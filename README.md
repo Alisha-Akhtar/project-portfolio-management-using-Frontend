@@ -16,19 +16,19 @@ An internship-evaluation frontend project built with React, Vite, and Material U
 
 ## Getting Started
 
-```bash
+
 npm install
 npm run dev
-```
+
 
 Then open the printed local URL (usually `http://localhost:5173`).
 
 To create a production build:
 
-```bash
+
 npm run build
 npm run preview
-```
+
 
 ## First Run
 
@@ -38,8 +38,7 @@ npm run preview
 4. The Projects page is pre-seeded with 8 sample projects so the Dashboard and charts have data immediately.
 
 ## Folder Structure
-
-```
+`
 src/
   app/theme/           -> theme.js (single source of truth for all colors)
   components/
@@ -60,11 +59,11 @@ src/
   schemas/               -> authSchema.js, projectSchema.js (Zod)
   utils/                 -> localStorage.js, storageKeys.js
   data/                  -> seedProjects.js (dummy data)
-```
+
 
 ## Theming
 
-Every color in the app is read from `theme.palette.*` — nothing is hardcoded.
+Every color in the app is read from "theme.palette". — nothing is hardcoded.
 Open `src/app/theme/theme.js` and change any value in the `tokens` object (or
 the `palette` block) and the entire application updates automatically,
 including the dark mode variant (toggle via the moon/sun icon in the top bar).
@@ -74,3 +73,6 @@ including the dark mode variant (toggle via the moon/sun icon in the top bar).
 - Authentication is a **mock**, entirely backed by `localStorage` — there is no real backend or password hashing. Do not use real passwords.
 - The Add Project form autosaves a draft to `localStorage` as you type, and clears it on successful submit.
 - Deleting a project asks for confirmation via a reusable dialog.
+
+-**Author**
+Alisha Akhtar
